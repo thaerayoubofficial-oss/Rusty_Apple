@@ -1,0 +1,8 @@
+[package]
+name = "Bad_Apple"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ffmpeg-sidecar = "2"
+anyhow = "1"
